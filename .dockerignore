@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.txt
+!streamlit_app.py
+!return_patch/
+!return_patch/**
+!data/
+!data/curriculum.json
+!data/README.md
+**/__pycache__/

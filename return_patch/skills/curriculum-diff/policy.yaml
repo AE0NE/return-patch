@@ -1,0 +1,9 @@
+title_ratio_minimum: 0.76
+description_ratio_minimum: 0.79
+estimate_minimum: 0.88
+estimate_margin: 0.09
+title_weight: 0.8
+description_weight: 0.2
+minimum_title_length: 4
+title_prefixes: [기초]
+title_suffixes: [개론, 입문, 및실습]

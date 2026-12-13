@@ -1,0 +1,20 @@
+required_categories:
+  - 전공필수
+  - 전필
+high_priority_planned_changes:
+  - REMOVED
+  - REPLACED
+  - CODE_CHANGED
+  - CREDIT_CHANGED
+  - CATEGORY_CHANGED
+  - SEMESTER_CHANGED
+  - NEEDS_REVIEW
+high_priority_required_changes:
+  - REMOVED
+  - CREDIT_CHANGED
+  - CATEGORY_CHANGED
+  - REPLACED
+low_priority_completed_changes:
+  - RENAMED
+  - CODE_CHANGED
+maximum_checklist_items: 8

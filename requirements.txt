@@ -1,0 +1,4 @@
+fastmcp==4.2.9
+pydantic==2.14.4
+PyYAML==6.0.4
+streamlit==1.68.0
